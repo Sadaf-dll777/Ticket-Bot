@@ -1,12 +1,12 @@
 {
   "token": "",
-  "guild_id": 123,
-  "ticket_channel_id": 123,
-  "category_id_1": 123,
+  "guild_id": 1388137428153274558,
+  "ticket_channel_id": 1388137429235666959,
+  "category_id_1": 1388137429235666957,
   "category_id_2": 123,
-  "team_role_id_1": 123,
+  "team_role_id_1": 280759048477999106,
   "team_role_id_2": 123,
-  "log_channel_id": 123,
+  "log_channel_id": 1388137429235666958,
   "timezone": "CET",
   "embed_title": "Support-Tickets",
   "embed_description": "Here you can open a Support Ticket!"
